@@ -1,5 +1,4 @@
-# Project Title
-express rate limiter app
+# express rate limiter app
 
 ## Description
 
